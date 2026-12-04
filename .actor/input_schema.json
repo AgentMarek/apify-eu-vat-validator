@@ -1,0 +1,4 @@
+{"title":"EU VAT Number Validator","type":"object","schemaVersion":1,"properties":{
+"vatNumbers":{"title":"VAT numbers","type":"array","editor":"stringList","description":"One per line, with 2-letter country prefix, e.g. DE811128135, SK2020317068, FR40303265045. Spaces and dots are ignored. Greece: EL (GR is accepted). Northern Ireland: XI.","prefill":["SK2020317068","DE811128135"]},
+"defaultCountry":{"title":"Default country (for numbers without prefix)","type":"string","enum":["NONE","AT","BE","BG","CY","CZ","DE","DK","EE","EL","ES","FI","FR","HR","HU","IE","IT","LT","LU","LV","MT","NL","PL","PT","RO","SE","SI","SK","XI"],"default":"NONE","description":"Applied only to entries without a country prefix."}},
+"required":["vatNumbers"]}
